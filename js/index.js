@@ -44,3 +44,18 @@ function findMax(n1, n2, n3) {
 const max = findMax(12, 45, 8);
 console.log(max);
 */
+
+/**Exercice 5 : Compter les voyelles
+function countVowels(str) {
+    const vowels = 'aeiouAEIOU';
+    let count = 0;
+    for (let i = 0; i < str.length; i++) {
+        if (vowels.includes(str[i])) {
+            count++;
+        }
+    }
+    return count;
+}
+const vowelCount = countVowels("javascript");
+console.log(vowelCount);
+*/
