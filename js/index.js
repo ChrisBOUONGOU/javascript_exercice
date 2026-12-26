@@ -10,7 +10,7 @@
 }
 */
 
-
+/**Exercice 2 : Calculatrice simple
 function calculate(n1, n2, operator) {
     switch(operator) {
         case '+':
@@ -27,3 +27,12 @@ function calculate(n1, n2, operator) {
 }
 const result = calculate(10, 5, '+');
 console.log(result);
+*/
+
+/**Exercice 3 : Inverser une chaîne de caractères
+function reverseString(str){
+    return str.split('').reverse().join('');
+}
+const reversed = reverseString("Hello, World!");
+console.log(reversed);
+*/
