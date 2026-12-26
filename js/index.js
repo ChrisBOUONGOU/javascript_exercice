@@ -36,3 +36,11 @@ function reverseString(str){
 const reversed = reverseString("Hello, World!");
 console.log(reversed);
 */
+
+/**Exercice 4 : Trouver le maximum
+function findMax(n1, n2, n3) {
+    return Math.max(n1, n2, n3);
+}
+const max = findMax(12, 45, 8);
+console.log(max);
+*/
