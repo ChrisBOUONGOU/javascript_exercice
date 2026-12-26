@@ -9,3 +9,21 @@
     return str;
 }
 */
+
+
+function calculate(n1, n2, operator) {
+    switch(operator) {
+        case '+':
+            return n1 + n2;
+        case '-':
+            return n1 - n2;
+        case '*':
+            return n1 * n2;
+        case '/':
+            return n1 / n2;
+        default:
+            return "Opérateur non supporté";
+    }
+}
+const result = calculate(10, 5, '+');
+console.log(result);
