@@ -68,3 +68,12 @@ function removeDuplicates(arr) {
 const uniqueTab = removeDuplicates(tab);
 console.log(uniqueTab);
 */
+
+/**Exercice 7 : Filtrer les nombres positifs d'un tableau
+const tab = [1,2,3,4,5,6,7,8,9,10];
+function positiveNumbers(arr) {
+    return arr.filter(num => num > 0);
+}
+const positiveNums = positiveNumbers(tab);
+console.log(positiveNums);
+*/
