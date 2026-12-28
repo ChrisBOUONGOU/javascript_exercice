@@ -77,3 +77,12 @@ function positiveNumbers(arr) {
 const positiveNums = positiveNumbers(tab);
 console.log(positiveNums);
 */
+/**Exercice 8 : Calculer la moyenne d'un tableau
+const tab = [1,2,3,4,5,6,7,8,9,10];
+function calculateAverage(arr) {
+    const sum = arr.reduce((acc, num) => acc + num, 0);
+    return sum / arr.length;
+}
+const average = calculateAverage(tab);
+console.log(average);
+*/
