@@ -59,3 +59,12 @@ function countVowels(str) {
 const vowelCount = countVowels("javascript");
 console.log(vowelCount);
 */
+
+/**Exercice 6 : Supprimer les doublons d'un tableau
+const tab = [1, 2, 2, 3, 4, 4];
+function removeDuplicates(arr) {
+    return [...new Set(arr)];
+}
+const uniqueTab = removeDuplicates(tab);
+console.log(uniqueTab);
+*/
